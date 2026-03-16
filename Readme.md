@@ -9,4 +9,6 @@ this is readme file for GeneratePDFMCP project. This project is designed to gene
 ## Installation
 To install the project, follow these steps:
 1. Clone the repository:
-```bashgit clone
+```bash
+git clone
+```
